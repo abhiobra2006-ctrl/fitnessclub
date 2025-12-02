@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FitZone Club - Fitness & Gym</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f5f5f5;color:#222}
+header{background:url('gym-banner.jpg') center/cover no-repeat;color:#fff;text-align:center;padding:70px 20px;position:relative}
+header::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.55)}
+header .content{position:relative;z-index:1}
+header h1{font-size:2.5rem;margin-bottom:8px}
+header p{font-size:.95rem}
+nav{background:#111827;text-align:center;padding:8px 10px}
+nav a{color:#fff;margin:0 12px;text-decoration:none;font-size:.9rem}
+nav a:hover{color:#facc15}
+.section{width:90%;max-width:1100px;margin:30px auto}
+.section h2{margin-bottom:10px;border-left:4px solid #facc15;padding-left:7px;font-size:1.4rem}
+.section>p{font-size:.9rem;color:#555;margin-bottom:15px}
+.grid{display:flex;flex-wrap:wrap;gap:15px}
+.card{background:#fff;border-radius:6px;box-shadow:0 2px 6px rgba(0,0,0,.1);padding:12px}
+.table-wrapper{overflow-x:auto;background:#fff;border-radius:6px;box-shadow:0 2px 6px rgba(0,0,0,.1);padding:10px}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{border:1px solid #ddd;padding:8px;text-align:center}
+th{background:#111827;color:#fff;font-weight:normal}
+tr:nth-child(even){background:#f9fafb}
+.trainer{flex:1 1 calc(33% - 10px);text-align:center}
+.trainer img{width:100%;max-width:180px;height:180px;object-fit:cover;border-radius:50%;margin-bottom:8px}
+.trainer h3{margin-bottom:4px;font-size:1rem}
+.trainer p{font-size:.85rem;color:#555}
+.tag{display:inline-block;margin:2px 3px;padding:2px 6px;border-radius:999px;background:#e5e7eb;font-size:.75rem}
+.plan{flex:1 1 calc(33% - 10px);text-align:center}
+.plan h3{margin-bottom:4px}
+.plan h4{font-size:1.3rem;margin:6px 0;color:#16a34a}
+.plan ul{list-style:none;font-size:.85rem;margin:8px 0}
+.plan li{margin:4px 0}
+.plan button{margin-top:8px;padding:7px 15px;border:none;border-radius:4px;background:#111827;color:#fff;font-size:.85rem;cursor:pointer}
+.plan button:hover{background:#020617}
+.blog-card{flex:1 1 calc(33% - 10px);font-size:.9rem}
+.blog-card h3{margin-bottom:4px}
+.blog-card span{font-size:.75rem;color:#9ca3af}
+.btn{display:inline-block;margin-top:10px;padding:7px 14px;border-radius:4px;border:none;background:#f97316;color:#fff;font-size:.85rem;text-decoration:none}
+.btn:hover{background:#ea580c}
+footer{text-align:center;background:#111827;color:#9ca3af;padding:10px;margin-top:25px;font-size:.8rem}
+@media(max-width:850px){
+  .trainer,.plan,.blog-card{flex:1 1 48%}
+}
+@media(max-width:600px){
+  header h1{font-size:2rem}
+  .trainer,.plan,.blog-card{flex:1 1 100%}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="content">
+    <h1>FitZone Club</h1>
+    <p>Transform your body, mind and lifestyle with expert-guided workouts.</p>
+  </div>
+</header>
+
+<nav>
+  <a href="#classes">Class Schedule</a>
+  <a href="#trainers">Trainers</a>
+  <a href="#membership">Membership</a>
+  <a href="#blog">Fitness Blog</a>
+</nav>
+
+<!-- Class Schedule -->
+<section class="section" id="classes">
+  <h2>Class Schedule</h2>
+  <p>Join our group classes and stay consistent with your fitness routine.</p>
+  <div class="table-wrapper">
+    <table>
+      <tr>
+        <th>Time</th>
+        <th>Monday</th>
+        <th>Wednesday</th>
+        <th>Friday</th>
+        <th>Saturday</th>
+      </tr>
+      <tr>
+        <td>6:00 - 7:00 AM</td>
+        <td>Yoga</td>
+        <td>HIIT</td>
+        <td>Strength Training</td>
+        <td>Power Yoga</td>
+      </tr>
+      <tr>
+        <td>7:00 - 8:00 AM</td>
+        <td>CrossFit</td>
+        <td>Spin Class</td>
+        <td>Cardio Blast</td>
+        <td>Bootcamp</td>
+      </tr>
+      <tr>
+        <td>6:00 - 7:00 PM</td>
+        <td>Zumba</td>
+        <td>Functional Training</td>
+        <td>Boxing Basics</td>
+        <td>Dance Fitness</td>
+      </tr>
+      <tr>
+        <td>7:00 - 8:00 PM</td>
+        <td>Strength & Core</td>
+        <td>Mobility & Stretch</td>
+        <td>HIIT</td>
+        <td>Open Gym</td>
+      </tr>
+    </table>
+  </div>
+</section>
+
+<!-- Trainer Profiles -->
+<section class="section" id="trainers">
+  <h2>Meet Our Trainers</h2>
+  <p>Certified, experienced and passionate about helping you reach your goals.</p>
+  <div class="grid">
+    <div class="card trainer">
+      <img src="https://img.timesnownews.com/7khali_1535382640__rend_1_1.jpg" alt="Trainer 1">
+      <h3>Khali</h3>
+      <p>Head Coach • Strength & Conditioning</p>
+      <p>
+        <span class="tag">Strength</span>
+        <span class="tag">Weight Loss</span>
+        <span class="tag">Athlete Training</span>
+      </p>
+    </div>
+    <div class="card trainer">
+      <img src="https://images.mid-day.com/images/images/2025/apr/Baba-Ramdev-file_d.jpg" alt="Trainer 2">
+      <h3>Ramdev</h3>
+      <p>Certified Yoga & Pilates Instructor</p>
+      <p>
+        <span class="tag">Yoga</span>
+        <span class="tag">Flexibility</span>
+        <span class="tag">Stress Relief</span>
+      </p>
+    </div>
+    <div class="card trainer">
+      <img src="https://indianmemetemplates.com/wp-content/uploads/Tere-pichwade-se-dhua-nikal-jayega-Raja-Gujjar.webp" alt="Trainer 3">
+      <h3>Rajeev Bhati</h3>
+      <p>Functional Training & HIIT Specialist</p>
+      <p>
+        <span class="tag">HIIT</span>
+        <span class="tag">Endurance</span>
+        <span class="tag">Fat Burn</span>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Membership Plans -->
+<section class="section" id="membership">
+  <h2>Membership Plans</h2>
+  <p>Choose a plan that matches your commitment level and fitness goals.</p>
+  <div class="grid">
+    <div class="card plan">
+      <h3>Monthly</h3>
+      <h4>₹1,999</h4>
+      <ul>
+        <li>Access to gym floor</li>
+        <li>2 group classes / week</li>
+        <li>Body assessment once a month</li>
+      </ul>
+      <button>Join Monthly</button>
+    </div>
+    <div class="card plan">
+      <h3>Quarterly</h3>
+      <h4>₹4,999</h4>
+      <ul>
+        <li>Unlimited group classes</li>
+        <li>Customized workout plan</li>
+        <li>Diet guidance</li>
+      </ul>
+      <button>Join Quarterly</button>
+    </div>
+    <div class="card plan">
+      <h3>Annual</h3>
+      <h4>₹14,999</h4>
+      <ul>
+        <li>All club access</li>
+        <li>Personal trainer (4 sessions/month)</li>
+        <li>Exclusive events & workshops</li>
+      </ul>
+      <button>Join Annual</button>
+    </div>
+  </div>
+</section>
+
+<!-- Fitness Blog -->
+<section class="section" id="blog">
+  <h2>Fitness Tips & Blog</h2>
+  <p>Stay informed and motivated with science-backed fitness advice.</p>
+  <div class="grid">
+    <article class="card blog-card">
+      <h3>5 Beginner Mistakes to Avoid at the Gym</h3>
+      <span>TRAINING • 5 min read</span>
+      <p style="margin:6px 0;">Learn how to start safely, avoid injuries and set realistic goals when you’re new to working out.</p>
+      <a href="#" class="btn">Read More</a>
+    </article>
+    <article class="card blog-card">
+      <h3>Simple Nutrition Rules for Fat Loss</h3>
+      <span>NUTRITION • 6 min read</span>
+      <p style="margin:6px 0;">No crash diets—just easy daily habits that help you lose fat and keep your energy up.</p>
+      <a href="#" class="btn">Read More</a>
+    </article>
+    <article class="card blog-card">
+      <h3>Why Strength Training Is Important for Women</h3>
+      <span>STRENGTH • 4 min read</span>
+      <p style="margin:6px 0;">Build confidence, muscle and bone health without “bulking up” unnecessarily.</p>
+      <a href="#" class="btn">Read More</a>
+    </article>
+  </div>
+</section>
+
+<footer>
+  © 2025 FitZone Club • Open 6:00 AM – 10:00 PM • Contact: +91-7078236617
+</footer>
+
+</body>
+</html>
